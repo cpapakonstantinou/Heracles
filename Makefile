@@ -3,7 +3,7 @@ CXX = g++-13
 CXXFLAGS = -std=c++23 -Wall -O0 -I ./inc -march=native
 LDFLAGS ?=
 LDLIBS ?= 
-HEADERS = inc/oracle.h inc/heracles.h inc/pythia.h
+HEADERS = inc/oracle.h inc/heracles.h inc/pythia.h inc/iolaus.h
 PREFIX ?= /usr
 INSTALLDIR ?= $(PREFIX)/include/oracle
 

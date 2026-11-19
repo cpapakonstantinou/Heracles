@@ -135,8 +135,7 @@ namespace oracle
 
 			Measurements m;
 			for (int i = 0; i < perfmon_getNumberOfMetrics(id); ++i)
-				m.values.emplace_back(perfmon_getMetricName(id, i),
-					perfmon_getLastMetric(id, i, 0));
+				m.values.emplace_back(perfmon_getMetricName(id, i), perfmon_getLastMetric(id, i, 0));
 			return m;
 		}
 	};
