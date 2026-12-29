@@ -1,0 +1,20 @@
+# Types are CamelCase, but for a few that read like those of the standard library.
+# Other names are lower_case. Private members have a _ in front.
+Checks:
+  - '-*'
+  - 'readability-identifier-naming'
+  - 'readability-isolate-declaration'
+HeaderFilterRegex: '(^|/)(inc|test)/'
+CheckOptions:
+  - { key: readability-identifier-naming.ClassCase,           value: CamelCase }
+  - { key: readability-identifier-naming.StructCase,          value: CamelCase }
+  - { key: readability-identifier-naming.EnumCase,            value: CamelCase }
+  - { key: readability-identifier-naming.MethodCase,          value: lower_case }
+  - { key: readability-identifier-naming.PublicMemberCase,    value: lower_case }
+  - { key: readability-identifier-naming.PrivateMemberCase,   value: lower_case }
+  - { key: readability-identifier-naming.PrivateMemberPrefix, value: _ }
+  - { key: readability-identifier-naming.FunctionCase,        value: lower_case }
+  - { key: readability-identifier-naming.VariableCase,        value: lower_case }
+  - { key: readability-identifier-naming.ParameterCase,       value: lower_case }
+  - { key: readability-identifier-naming.StructIgnoredRegexp, value: '^(is_complex|real_type)$' }
+  - { key: readability-identifier-naming.EnumIgnoredRegexp,   value: '^divination$' }
